@@ -1,4 +1,0 @@
-# Model assumptions
-The pack has 96 series groups of four parallel 50 Ah cells. Open circuit voltage is a linear approximation, 3 + 1.2 SOC volts. Each cell uses an 18 mΩ resistance. Parallel group current is distributed using Kirchhoff's current law. Pack current is estimated from P = VI - I²R. SOC uses coulomb counting; temperature uses a lumped heat capacity of 900 J/K and linear cooling to 25 °C.
-Longitudinal motion uses explicit integration of traction, drag, rolling resistance and braking for a 1900 kg vehicle. The controller has OFF, PRECHARGE, READY and latched FAULT states. Virtual bus records are logical numeric fields, not encoded CAN frames.
-This is a simplified educational model: no validated chemistry, inverter dynamics, hardware interface, real CAN protocol, functional safety certification or 3D model. Fixed timestep browser execution is not real-time control.
